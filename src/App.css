@@ -1,38 +1,172 @@
-.App {
+@import url('https://fonts.googleapis.com/css2?family=Dosis:wght@200..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap');
+
+:root {
+  --primary-color: #112233;
+  --color-pink: #f1037a;
+  --color-purple: rgb(153, 0, 167);
+  --color-orange: #f1683a;
+  --color-yellow: #fff70c;
+}
+
+/* .App {
+  text-align: center;
+}*/
+
+body {
+  font-family: Dosis !important;
+  background-color: #2d2d2d !important;
+  color: #eee;
+  margin: 0;
+  font-size: 16px;
+}
+
+a {
+  text-decoration: none;
+  color: #eee;
+}
+
+/* ----------------Navbar */
+
+
+/* header {
+  display: flex;
+  align-items: center;
+  width: 1140px;
+  max-width: 80%;
+  height: 50px;
+  margin: auto;
+  position: relative;
+  z-index: 100;
+} */
+
+/* header a {
+  margin-right: 40px;
+  padding: 5px 10px;
+  background-color: rgb(153, 0, 167);
+} */
+.logo {
+  width: 100px;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  overflow: hidden;
+  z-index: 100;
+}
+
+Nav .navss {
+  background-color: #2d2d2d;
+  padding: 16px 20px !important;
+  margin-right: 15px;
+  color: #e40814;
+  font-weight: 500;
+  border-radius: 3px;
+}
+
+Nav .navss:hover {
+  color: tomato;
+  background-color: #2d2d2d;
+}
+
+Nav .navss.active {
+  color: #eee !important;
+}
+
+/*---------------------------- movielist */
+.iconicMoviesTitle {
+  text-align: center;
+  color: #e40814;
+
+  padding: 30px 0 20px;
+}
+
+.iconicMoviesTitle:hover {
+  color: #eee;
+  transition: 0.2s;
+}
+
+.movielist {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.moviecard {
+  width: 18rem;
+  height: 520px;
+  background-color: #2d2d2d !important;
+  color: #eee !important;
+  border-radius: 10px;
+  border: 1px solid white;
+  overflow: hidden;
+  margin: 20px;
+  border: none !important;
+  padding-bottom: 10px;
+}
+
+.moviecard:hover {
+  box-shadow: #040202 1px 1px 10px;
+  -webkit-transform: scale(1.05);
+  transition: 0.1s;
+}
+
+.cardimg {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 0 0 5px 5px;
+}
+
+.cardtext {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/*----------addmovie*/
+.addmovie{
+  display: flex;
+  justify-content: center;
+  margin: 10px 0 30px;
+}
+
+
+
+
+
+
+
+/* -------------------Footer */
+.footer {
+  overflow: hidden;
+  background-color: #f8f9fa;
+  /* border-radius: 50% 50% 0 0; */
+  padding: 50px;
   text-align: center;
 }
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.footer button {
+  min-width: 100px;
+  margin: 10px;
+  border: none;
+  background-color: #2d2d2d;
+  padding: 16px 20px !important;
+  margin-right: 15px;
+  color: #e40814;
+  font-weight: 500;
+  border-radius: 3px;
+}
+.footer button:hover {
+  cursor: pointer;
+  color: tomato;
+  background-color: #2d2d2d;
+}
+.footer button.active {
+  color: #eee !important;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.footer_content {
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
 }
