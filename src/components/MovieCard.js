@@ -1,10 +1,12 @@
 import React from 'react';
 import Card from 'react-bootstrap/Card';
+import { Link } from 'react-router-dom';
 import ReactStars from 'react-stars'
 
 function MovieCard({ el }) {
+
     return (
-        <div>
+        <Link to={`/trailer/${el.title}`}style={{textDecoration:"none", color:"#eee"}}>
             <Card title={el.title} className='moviecard'>
                 <Card.Img variant="top" src={el.img} className='cardimg' />
                 <Card.Body className='cardbodyy'>
@@ -21,7 +23,7 @@ function MovieCard({ el }) {
                     />
                 </Card.Body>
             </Card>
-        </div>
+        </Link>
     )
 }
 

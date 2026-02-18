@@ -6,6 +6,7 @@ function MovieList({ movies, setmovies, text, rate }) {
   return (
     <>
       <h1 className='iconicMoviesTitle'> The most iconic movies in history</h1>
+      
       <div className='addmovie'>
         <AddMovie movies={movies} setmovies={setmovies} />
       </div>

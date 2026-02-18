@@ -9,9 +9,9 @@
   --color-yellow: #fff70c;
 }
 
-/* .App {
-  text-align: center;
-}*/
+/* App {
+  color: #eee;
+} */
 
 body {
   font-family: Dosis !important;
@@ -169,4 +169,12 @@ Nav .navss.active {
 .footer_content {
   display: flex;
   justify-content: center;
+}
+.trailer{
+  color: #eee;
+  text-align: center;
+  padding: 20px;
+}
+.trailer {
+
 }

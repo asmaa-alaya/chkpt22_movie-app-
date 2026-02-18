@@ -9,6 +9,7 @@ import 'bootstrap/dist/css/bootstrap.min.css';
 import Contact from './components/Contact';
 import { Route, Routes } from 'react-router-dom';
 import About from './components/About';
+import Trailer from './components/Trailer';
 
 function App() {
   const TopBoxOffice = [
@@ -179,7 +180,9 @@ function App() {
       <Routes>
         <Route path="/" element={<MovieList movies={movies} setmovies={setmovies} text={text} rate={rate} />} />
         <Route path="/about" element={<About/>} />
-        <Route path="/contact" element={<Contact />} />
+        <Route path="/contact" element={<Contact/>} />
+        <Route path="/trailer/:title" element={<Trailer movies={movies}/>} />
+
       </Routes>
       {/* <Card_animated /> */}
       <Footerr />
@@ -187,3 +190,4 @@ function App() {
   );
 }
 export default App;
+

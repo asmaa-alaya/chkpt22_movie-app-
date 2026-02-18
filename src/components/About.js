@@ -2,7 +2,7 @@ import React from 'react'
 
 function About() {
   return (
-    <div>this is About</div>
+    <div style={{color:"white"}}>this is About</div>
   )
 }
 

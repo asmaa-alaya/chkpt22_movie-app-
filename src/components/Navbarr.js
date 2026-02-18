@@ -20,9 +20,9 @@ function Navbarr({ settext, setrate }) {
               style={{ maxHeight: '100px' }}
               navbarScroll
             >
-              <Nav.Link href="#action1" className='navss'> <Link>Home</Link></Nav.Link>
-              <Nav.Link href="#action2" className='navss'><Link to >Movies</Link></Nav.Link>
-              <Nav.Link href="#action2" className='navss'><Link> Tv Series</Link></Nav.Link>
+              <Nav.Link href="#action1" className='navss'> <Link to= "/">Home</Link></Nav.Link>
+              <Nav.Link href="#action2" className='navss'><Link to="/about" >Movies</Link></Nav.Link>
+              <Nav.Link href="#action2" className='navss'><Link to="/contact" > Tv Series</Link></Nav.Link>
             </Nav>
             <ReactStars
               count={5}
